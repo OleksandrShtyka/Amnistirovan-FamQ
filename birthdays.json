@@ -1,0 +1,19 @@
+{
+    "guilds": {
+        "1500863569879629953": {
+            "congrats_channel_id": "1514717392687730839",
+            "guild_name": "Amnistirovan FamQ"
+        }
+    },
+    "birthdays": [
+        {
+            "user_id": "1072948321372614737",
+            "guild_id": "1500863569879629953",
+            "birth_day": 11,
+            "birth_month": 6,
+            "birth_year": 2005,
+            "username": "GDev_instance",
+            "guild_name": "Amnistirovan FamQ"
+        }
+    ]
+}
